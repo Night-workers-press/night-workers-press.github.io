@@ -6,7 +6,7 @@ Wikidata: Q141989454 · Distribution: Amazon (Kindle, paperback, hardcover)
 
 ## Translators
 
-- [Edgard Bronce-Ceray](https://night-workers-press.github.io/edgard-bronce-ceray.html): Michel Zévaco, Émile Gaboriau, Edmond Rostand, Alexandre Marius Jacob. Wikidata Q140145565.
+- [Edgard Bronce-Ceray](https://night-workers-press.github.io/edgard-bronce-ceray.html): Michel Zévaco, Émile Gaboriau, Edmond Rostand, Alexandre Marius Jacob. Wikidata Q140145565. Translator's note: [Translating Zévaco: Notes on a Complete English Canon](https://doi.org/10.5281/zenodo.24044267) (Zenodo, 2026).
 - [Sofia E. V. Hamett](https://night-workers-press.github.io/sofia-hamett.html): Ponson du Terrail (the Rocambole saga and his forgotten novels), Maurice Leblanc (Arsène Lupin), Gaston Leroux, Gaboriau, Rostand. Wikidata Q141989458.
 - [Charles Hidetamabiveti](https://night-workers-press.github.io/charles-hidetamabiveti.html): English–Japanese editions of foreign eyewitness accounts of the Bakumatsu, starting with Eugène Collache's memoir of the Boshin War. Wikidata Q141989459.
 
