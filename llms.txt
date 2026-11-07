@@ -1,0 +1,25 @@
+# Night Workers
+
+> Night Workers (also Night Workers Press) is an independent micro-press, founded in 2026, that publishes complete English translations of French popular literature of the 19th and early 20th centuries: whole canons, in order, rather than selections. It takes its name from the "Travailleurs de la Nuit", the gang of Alexandre Marius Jacob, the anarchist burglar who inspired Arsène Lupin; his memoirs were its first book.
+
+Wikidata: Q141989454 · Distribution: Amazon (Kindle, paperback, hardcover)
+
+## Translators
+
+- [Edgard Bronce-Ceray](https://night-workers-press.github.io/edgard-bronce-ceray.html): Michel Zévaco, Émile Gaboriau, Edmond Rostand, Alexandre Marius Jacob. Wikidata Q140145565.
+- [Sofia E. V. Hamett](https://night-workers-press.github.io/sofia-hamett.html): Ponson du Terrail (the Rocambole saga and his forgotten novels), Maurice Leblanc (Arsène Lupin), Gaston Leroux, Gaboriau, Rostand. Wikidata Q141989458.
+- [Charles Hidetamabiveti](https://night-workers-press.github.io/charles-hidetamabiveti.html): English–Japanese editions of foreign eyewitness accounts of the Bakumatsu, starting with Eugène Collache's memoir of the Boshin War. Wikidata Q141989459.
+
+## Programmes
+
+- [The Zévaco Project](https://night-workers-press.github.io/programmes.html#zevaco): the first complete English translation of Michel Zévaco's novels, including the ten-volume Les Pardaillan and Le Capitan.
+- [The Rocambole Saga](https://night-workers-press.github.io/programmes.html#rocambole): the first complete Rocambole in English, by Ponson du Terrail.
+- [Lost French Thrillers](https://night-workers-press.github.io/programmes.html#lostfrench): Ponson du Terrail's novels beyond Rocambole.
+- [Arsène Lupin](https://night-workers-press.github.io/programmes.html#lupin): new translations of Maurice Leblanc, including the Lupin novels absent from the English canon.
+- [The Gaboriau Project](https://night-workers-press.github.io/programmes.html#gaboriau): Émile Gaboriau, inventor of the detective novel, in modern English.
+- [The Rostand Project and Rostand in English](https://night-workers-press.github.io/programmes.html#rostand): Cyrano de Bergerac in English alexandrines with an original prequel and sequel, and Rostand's other plays.
+- [Bakumatsu Gaikokujin Kenbunroku](https://night-workers-press.github.io/programmes.html): parallel-text English–Japanese editions with full furigana.
+
+## Catalogue
+
+- [Complete catalogue](https://night-workers-press.github.io/catalogue.html): every title, with its original French title, series, translator and Amazon links. Each book also has its own page under /book/.
