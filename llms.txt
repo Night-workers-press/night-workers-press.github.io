@@ -8,7 +8,7 @@ Wikidata: Q141989454 · Distribution: Amazon (Kindle, paperback, hardcover)
 
 - [Edgard Bronce-Ceray](https://night-workers-press.github.io/edgard-bronce-ceray.html): Michel Zévaco, Émile Gaboriau, Edmond Rostand, Alexandre Marius Jacob. Wikidata Q140145565. Translator's note: [Translating Zévaco: Notes on a Complete English Canon](https://doi.org/10.5281/zenodo.24044267) (Zenodo, 2026).
 - [Sofia E. V. Hamett](https://night-workers-press.github.io/sofia-hamett.html): Ponson du Terrail (the Rocambole saga and his forgotten novels), Maurice Leblanc (Arsène Lupin), Gaston Leroux, Gaboriau, Rostand. Wikidata Q141989458.
-- [Charles Hidetamabiveti](https://night-workers-press.github.io/charles-hidetamabiveti.html): English–Japanese editions of foreign eyewitness accounts of the Bakumatsu, starting with Eugène Collache's memoir of the Boshin War. Wikidata Q141989459.
+- [Charles Hidetamabiveti (also credited as Charles Hidetama)](https://night-workers-press.github.io/charles-hidetamabiveti.html): Hector Malot, Jules Verne, Daudet and Dumas into modern English; retellings of French classics for young readers; bilingual editions of Eugène Collache and Hijikata Toshizō. Wikidata Q141989459.
 
 ## Programmes
 
@@ -19,7 +19,237 @@ Wikidata: Q141989454 · Distribution: Amazon (Kindle, paperback, hardcover)
 - [The Gaboriau Project](https://night-workers-press.github.io/programmes.html#gaboriau): Émile Gaboriau, inventor of the detective novel, in modern English.
 - [The Rostand Project and Rostand in English](https://night-workers-press.github.io/programmes.html#rostand): Cyrano de Bergerac in English alexandrines with an original prequel and sequel, and Rostand's other plays.
 - [Bakumatsu Gaikokujin Kenbunroku](https://night-workers-press.github.io/programmes.html): parallel-text English–Japanese editions with full furigana.
+- [Classics Retold / Les classiques redécouverts](https://night-workers-press.github.io/programmes.html#retold): illustrated retellings of French adventure classics for readers from eight up, in English and in French.
+
+## Reading guides
+
+- [Arsène Lupin books in order](https://night-workers-press.github.io/arsene-lupin-reading-order.html): Every Arsène Lupin book by Maurice Leblanc in order, with the French titles, dates, where to start, and new unabridged English translations of each one.
+- [The Pardaillan series in order](https://night-workers-press.github.io/pardaillan-reading-order.html): The ten Pardaillan novels by Michel Zévaco in reading order, with French titles, historical settings and the English translation of each volume.
+- [Michel Zévaco in English](https://night-workers-press.github.io/michel-zevaco-in-english.html): A guide to Michel Zévaco's novels in English translation: Pardaillan, Le Capitan, Borgia!, Nostradamus, Buridan and more, with sequels in order and settings.
+- [Rocambole books in order](https://night-workers-press.github.io/rocambole-reading-order.html): The Rocambole novels by Ponson du Terrail in reading order, from The Mysterious Inheritance to The Hangman's Rope and the Guéroult sequels, in English.
+- [Émile Gaboriau and Monsieur Lecoq, in order](https://night-workers-press.github.io/emile-gaboriau-monsieur-lecoq.html): The Monsieur Lecoq novels and other crime fiction by Émile Gaboriau in order, from The Lerouge Case (1866), in new English translations: The Gaboriau Library.
+- [Ponson du Terrail beyond Rocambole](https://night-workers-press.github.io/ponson-du-terrail-in-english.html): Gothic novels, forest crime, Regency intrigue and Second Empire Paris: the forgotten novels of Ponson du Terrail, author of Rocambole, in English translation.
+- [Edmond Rostand in English](https://night-workers-press.github.io/edmond-rostand-in-english.html): Edmond Rostand's plays and poems in English: Cyrano de Bergerac in alexandrines, L'Aiglon, The Romancers, The Distant Princess, Don Juan's Last Night and more.
+- [Hector Malot in English](https://night-workers-press.github.io/hector-malot-nobodys-boy-nobodys-girl.html): Which edition of Nobody's Boy or Nobody's Girl should you choose? Complete and children's versions of Hector Malot's Sans Famille and En Famille, in English.
+- [French classics for young readers](https://night-workers-press.github.io/french-classics-for-young-readers.html): Illustrated retellings of French adventure classics for ages 8 to 18: Nobody's Boy, Nobody's Girl, Surcouf, Pardaillan. En français : Les classiques redécouverts.
+- [Robert Surcouf, 1827–2027](https://night-workers-press.github.io/robert-surcouf-2027.html): Who was Robert Surcouf, the privateer of Saint-Malo? Books in English and French for the bicentenary of his death, 8 July 2027, for adults and young readers.
+- [Hakodate, 1869: Hijikata and the French](https://night-workers-press.github.io/hijikata-collache-hakodate.html): Primary sources on the Boshin War in Ezo: Hijikata Toshizō's haiku (Hōgyoku) in English and French, and the memoir of Eugène Collache, a French officer.
 
 ## Catalogue
 
-- [Complete catalogue](https://night-workers-press.github.io/catalogue.html): every title, with its original French title, series, translator and Amazon links. Each book also has its own page under /book/.
+- [Complete catalogue](https://night-workers-press.github.io/catalogue.html): 179 titles, 144 published, each with its own page, original title, translator and Amazon links.
+
+### The Zévaco Project
+
+- [Les Pardaillan, Volume I](https://night-workers-press.github.io/book/les-pardaillan-volume-i.html): Michel Zévaco, Les Pardaillan
+- [Les Pardaillan, Volume II](https://night-workers-press.github.io/book/les-pardaillan-volume-ii.html): Michel Zévaco, L'Épopée d'amour
+- [Les Pardaillan, Volume III](https://night-workers-press.github.io/book/les-pardaillan-volume-iii.html): Michel Zévaco, La Fausta
+- [Les Pardaillan, Volume IV](https://night-workers-press.github.io/book/les-pardaillan-volume-iv.html): Michel Zévaco, Fausta vaincue
+- [Les Pardaillan, Volume V](https://night-workers-press.github.io/book/les-pardaillan-volume-v.html): Michel Zévaco, Pardaillan et Fausta
+- [Les Pardaillan, Volume VI](https://night-workers-press.github.io/book/les-pardaillan-volume-vi.html): Michel Zévaco, Les Amours de Chico
+- [Les Pardaillan, Volume VII](https://night-workers-press.github.io/book/les-pardaillan-volume-vii.html): Michel Zévaco, Le Fils de Pardaillan
+- [Les Pardaillan, Volume VIII](https://night-workers-press.github.io/book/les-pardaillan-volume-viii.html): Michel Zévaco, Le Trésor de Fausta
+- [Les Pardaillan, Volume IX](https://night-workers-press.github.io/book/les-pardaillan-volume-ix.html): Michel Zévaco, La Fin de Pardaillan
+- [Les Pardaillan, Volume X](https://night-workers-press.github.io/book/les-pardaillan-volume-x.html): Michel Zévaco, La Fin de Fausta
+- [The Complete First Chronicle](https://night-workers-press.github.io/book/the-complete-first-chronicle.html): Michel Zévaco
+- [The Pardaillan, Volume One](https://night-workers-press.github.io/book/the-pardaillan-volume-one.html): Michel Zévaco, Les Pardaillan
+- [Le Capitan, Volume I](https://night-workers-press.github.io/book/le-capitan-volume-i.html): Michel Zévaco, Le Capitan
+- [Le Capitan, Volume II](https://night-workers-press.github.io/book/le-capitan-volume-ii.html): Michel Zévaco, Le Capitan
+- [Borgia!](https://night-workers-press.github.io/book/borgia.html): Michel Zévaco, Borgia !
+- [Triboulet](https://night-workers-press.github.io/book/triboulet.html): Michel Zévaco
+- [The Court of Miracles](https://night-workers-press.github.io/book/the-court-of-miracles.html): Michel Zévaco, La Cour des Miracles
+- [The King in Love](https://night-workers-press.github.io/book/the-king-in-love.html): Michel Zévaco, Le Roi amoureux
+- [Nostradamus](https://night-workers-press.github.io/book/nostradamus.html): Michel Zévaco
+- [The Pré-aux-Clercs](https://night-workers-press.github.io/book/the-pre-aux-clercs.html): Michel Zévaco, Le Pré-aux-Clercs
+- [Fiorinda the Fair](https://night-workers-press.github.io/book/fiorinda-the-fair.html): Michel Zévaco, Fiorinda la Belle (1920)
+- [Fleurs de Paris](https://night-workers-press.github.io/book/fleurs-de-paris.html): Michel Zévaco (1904)
+- [Déchéance: Downfall](https://night-workers-press.github.io/book/decheance-downfall.html): Michel Zévaco, Déchéance
+- [The Great Adventure](https://night-workers-press.github.io/book/the-great-adventure.html): Michel Zévaco, La Grande Aventure
+- [The Lady in White, the Lady in Black](https://night-workers-press.github.io/book/the-lady-in-white-the-lady-in-black.html): Michel Zévaco, La Dame en blanc, la Dame en noir
+- [The Bridge of Sighs](https://night-workers-press.github.io/book/the-bridge-of-sighs.html): Michel Zévaco, Le Pont des Soupirs
+- [The Lovers of Venice](https://night-workers-press.github.io/book/the-lovers-of-venice.html): Michel Zévaco, Les Amants de Venise
+- [The Hôtel Saint-Pol](https://night-workers-press.github.io/book/the-hotel-saint-pol.html): Michel Zévaco, L'Hôtel Saint-Pol
+- [Jean sans Peur](https://night-workers-press.github.io/book/jean-sans-peur.html): Michel Zévaco
+- [Buridan](https://night-workers-press.github.io/book/buridan.html): Michel Zévaco, Buridan, héros de la tour de Nesle
+- [The Bloody Queen](https://night-workers-press.github.io/book/the-bloody-queen.html): Michel Zévaco, La Reine sanglante
+- [The Marquise de Pompadour](https://night-workers-press.github.io/book/the-marquise-de-pompadour.html): Michel Zévaco, La Marquise de Pompadour
+- [The King's Rival](https://night-workers-press.github.io/book/the-king-s-rival.html): Michel Zévaco, Le Rival du roi
+- [The Heroine](https://night-workers-press.github.io/book/the-heroine.html): Michel Zévaco, L'Héroïne
+- [Marie-Rose](https://night-workers-press.github.io/book/marie-rose.html): Michel Zévaco
+- [Don Juan](https://night-workers-press.github.io/book/don-juan.html): Michel Zévaco
+- [The Queen of Argot, Book One](https://night-workers-press.github.io/book/the-queen-of-argot-book-one.html): Michel Zévaco, La Reine d'Argot (1922)
+- [The Queen of Argot, Book Two](https://night-workers-press.github.io/book/the-queen-of-argot-book-two.html): Michel Zévaco, Primerose (1922)
+
+### The Rocambole Saga
+
+- [The Mysterious Inheritance, Part I](https://night-workers-press.github.io/book/the-mysterious-inheritance-part-i.html): Pierre-Alexis Ponson du Terrail, L'Héritage mystérieux
+- [The Mysterious Inheritance, Part II](https://night-workers-press.github.io/book/the-mysterious-inheritance-part-ii.html): Pierre-Alexis Ponson du Terrail, L'Héritage mystérieux
+- [The Knaves of Hearts, Part I](https://night-workers-press.github.io/book/the-knaves-of-hearts-part-i.html): Pierre-Alexis Ponson du Terrail, Le Club des Valets-de-Cœur
+- [The Knaves of Hearts, Part II](https://night-workers-press.github.io/book/the-knaves-of-hearts-part-ii.html): Pierre-Alexis Ponson du Terrail, Le Club des Valets-de-Cœur
+- [The Exploits of Rocambole, Part I](https://night-workers-press.github.io/book/the-exploits-of-rocambole-part-i.html): Pierre-Alexis Ponson du Terrail, Les Exploits de Rocambole
+- [The Exploits of Rocambole, Part II](https://night-workers-press.github.io/book/the-exploits-of-rocambole-part-ii.html): Pierre-Alexis Ponson du Terrail, Les Exploits de Rocambole
+- [The Exploits of Rocambole, Part III](https://night-workers-press.github.io/book/the-exploits-of-rocambole-part-iii.html): Pierre-Alexis Ponson du Terrail, Les Exploits de Rocambole
+- [The Knights of the Moonlight, Part I](https://night-workers-press.github.io/book/the-knights-of-the-moonlight-part-i.html): Pierre-Alexis Ponson du Terrail, Les Chevaliers du clair de lune
+- [The Knights of the Moonlight, Part II](https://night-workers-press.github.io/book/the-knights-of-the-moonlight-part-ii.html): Pierre-Alexis Ponson du Terrail, Les Chevaliers du clair de lune
+- [The Knights of the Moonlight, Part III](https://night-workers-press.github.io/book/the-knights-of-the-moonlight-part-iii.html): Pierre-Alexis Ponson du Terrail, Les Chevaliers du clair de lune
+- [The Knights of the Moonlight, Part IV](https://night-workers-press.github.io/book/the-knights-of-the-moonlight-part-iv.html): Pierre-Alexis Ponson du Terrail, Les Chevaliers du clair de lune
+- [The Resurrection of Rocambole, Part I](https://night-workers-press.github.io/book/the-resurrection-of-rocambole-part-i.html): Pierre-Alexis Ponson du Terrail, La Résurrection de Rocambole
+- [The Resurrection of Rocambole, Part II](https://night-workers-press.github.io/book/the-resurrection-of-rocambole-part-ii.html): Pierre-Alexis Ponson du Terrail, La Résurrection de Rocambole
+- [The Resurrection of Rocambole, Part III](https://night-workers-press.github.io/book/the-resurrection-of-rocambole-part-iii.html): Pierre-Alexis Ponson du Terrail, La Résurrection de Rocambole
+- [The Resurrection of Rocambole, Part IV](https://night-workers-press.github.io/book/the-resurrection-of-rocambole-part-iv.html): Pierre-Alexis Ponson du Terrail, La Résurrection de Rocambole
+- [Rocambole's Last Word, Part I](https://night-workers-press.github.io/book/rocambole-s-last-word-part-i.html): Pierre-Alexis Ponson du Terrail, Le Dernier Mot de Rocambole
+- [Rocambole's Last Word, Part II](https://night-workers-press.github.io/book/rocambole-s-last-word-part-ii.html): Pierre-Alexis Ponson du Terrail, Le Dernier Mot de Rocambole
+- [Rocambole's Last Word, Part III](https://night-workers-press.github.io/book/rocambole-s-last-word-part-iii.html): Pierre-Alexis Ponson du Terrail, Le Dernier Mot de Rocambole
+- [Rocambole's Last Word, Part IV](https://night-workers-press.github.io/book/rocambole-s-last-word-part-iv.html): Pierre-Alexis Ponson du Terrail, Le Dernier Mot de Rocambole
+- [Rocambole's Last Word, Part V](https://night-workers-press.github.io/book/rocambole-s-last-word-part-v.html): Pierre-Alexis Ponson du Terrail, Le Dernier Mot de Rocambole
+- [The Miseries of London, Volume One](https://night-workers-press.github.io/book/the-miseries-of-london-volume-one.html): Pierre-Alexis Ponson du Terrail, Les Misères de Londres
+- [The Miseries of London, Volume Two](https://night-workers-press.github.io/book/the-miseries-of-london-volume-two.html): Pierre-Alexis Ponson du Terrail, Les Misères de Londres
+- [The Miseries of London, Volume Three](https://night-workers-press.github.io/book/the-miseries-of-london-volume-three.html): Pierre-Alexis Ponson du Terrail, Les Misères de Londres
+- [The Miseries of London, Volume Four](https://night-workers-press.github.io/book/the-miseries-of-london-volume-four.html): Pierre-Alexis Ponson du Terrail, Les Misères de Londres
+- [Rocambole in Prison](https://night-workers-press.github.io/book/rocambole-in-prison.html): Pierre-Alexis Ponson du Terrail, Rocambole en prison
+- [The Hangman's Rope](https://night-workers-press.github.io/book/the-hangman-s-rope.html): Pierre-Alexis Ponson du Terrail, La corde du pendu
+- [The Return of Rocambole, Part I](https://night-workers-press.github.io/book/the-return-of-rocambole-part-i.html): Constant Guéroult, Le Retour de Rocambole (1877). Forthcoming
+- [The Return of Rocambole, Part II](https://night-workers-press.github.io/book/the-return-of-rocambole-part-ii.html): Constant Guéroult, Le Retour de Rocambole (1877). Forthcoming
+- [The Return of Rocambole, Part III](https://night-workers-press.github.io/book/the-return-of-rocambole-part-iii.html): Constant Guéroult, Le Retour de Rocambole (1877). Forthcoming
+- [The New Exploits of Rocambole, Part I](https://night-workers-press.github.io/book/the-new-exploits-of-rocambole-part-i.html): Constant Guéroult, Les Nouveaux Exploits de Rocambole. Forthcoming
+- [The New Exploits of Rocambole, Part II](https://night-workers-press.github.io/book/the-new-exploits-of-rocambole-part-ii.html): Constant Guéroult, Les Nouveaux Exploits de Rocambole. Forthcoming
+- [The New Exploits of Rocambole, Part III](https://night-workers-press.github.io/book/the-new-exploits-of-rocambole-part-iii.html): Constant Guéroult, Les Nouveaux Exploits de Rocambole. Forthcoming
+
+### The Lupin Project
+
+- [Arsène Lupin, Gentleman-Burglar](https://night-workers-press.github.io/book/arsene-lupin-gentleman-burglar.html): Maurice Leblanc, Arsène Lupin, gentleman-cambrioleur (1907)
+- [Arsène Lupin vs. Herlock Sholmes](https://night-workers-press.github.io/book/arsene-lupin-vs-herlock-sholmes.html): Maurice Leblanc, Arsène Lupin contre Herlock Sholmès (1908)
+- [The Hollow Needle](https://night-workers-press.github.io/book/the-hollow-needle.html): Maurice Leblanc, L'Aiguille creuse (1909)
+- [813](https://night-workers-press.github.io/book/813.html): Maurice Leblanc (1910)
+- [The Crystal Stopper](https://night-workers-press.github.io/book/the-crystal-stopper.html): Maurice Leblanc, Le Bouchon de cristal (1912)
+- [The Confidences of Arsène Lupin](https://night-workers-press.github.io/book/the-confidences-of-arsene-lupin.html): Maurice Leblanc, Les Confidences d'Arsène Lupin (1913)
+- [The Eight Strokes of the Clock](https://night-workers-press.github.io/book/the-eight-strokes-of-the-clock.html): Maurice Leblanc, Les Huit Coups de l'horloge (1923)
+- [The Countess of Cagliostro](https://night-workers-press.github.io/book/the-countess-of-cagliostro.html): Maurice Leblanc, La Comtesse de Cagliostro (1924)
+- [The Golden Triangle](https://night-workers-press.github.io/book/the-golden-triangle.html): Maurice Leblanc, Le Triangle d'or (1918)
+- [The Isle of Thirty Coffins](https://night-workers-press.github.io/book/the-isle-of-thirty-coffins.html): Maurice Leblanc, L'Île aux trente cercueils (1920)
+- [The Teeth of the Tiger](https://night-workers-press.github.io/book/the-teeth-of-the-tiger.html): Maurice Leblanc, Les Dents du tigre (1921)
+- [The Shell Splinter](https://night-workers-press.github.io/book/the-shell-splinter.html): Maurice Leblanc, L'Éclat d'obus (1923)
+- [The Emerald Cabochon](https://night-workers-press.github.io/book/the-emerald-cabochon.html): Maurice Leblanc, Le Cabochon d'émeraude
+- [The Lupin Plays](https://night-workers-press.github.io/book/the-lupin-plays.html): Maurice Leblanc and Francis de Croisset, Arsène Lupin, pièce en quatre actes (1908). Forthcoming
+- [Barnett & Co.](https://night-workers-press.github.io/book/barnett-co.html): Maurice Leblanc, L'Agence Barnett et Cie (1928)
+- [The Mélamare House](https://night-workers-press.github.io/book/the-melamare-house.html): Maurice Leblanc, La Demeure mystérieuse (1929)
+- [The Mystery of La Barre-y-va](https://night-workers-press.github.io/book/the-mystery-of-la-barre-y-va.html): Maurice Leblanc, La Barre-y-va (1931)
+- [The Girl with the Green Eyes](https://night-workers-press.github.io/book/the-girl-with-the-green-eyes.html): Maurice Leblanc, La Demoiselle aux yeux verts (1927)
+
+### Lost French Thrillers
+
+- [The Blacksmith of the Cour-Dieu, Volume One](https://night-workers-press.github.io/book/the-blacksmith-of-the-cour-dieu-volume-one.html): Pierre-Alexis Ponson du Terrail, Le Forgeron de la Cour-Dieu
+- [The Blacksmith of the Cour-Dieu, Volume Two](https://night-workers-press.github.io/book/the-blacksmith-of-the-cour-dieu-volume-two.html): Pierre-Alexis Ponson du Terrail, Le Forgeron de la Cour-Dieu
+- [The Sons of Judas, Book One](https://night-workers-press.github.io/book/the-sons-of-judas-book-one.html): Pierre-Alexis Ponson du Terrail, Les Fils de Judas
+- [The Sons of Judas, Book Two](https://night-workers-press.github.io/book/the-sons-of-judas-book-two.html): Pierre-Alexis Ponson du Terrail, Les Fils de Judas
+- [The Immortal Woman](https://night-workers-press.github.io/book/the-immortal-woman.html): Pierre-Alexis Ponson du Terrail, La Femme immortelle
+- [Memoirs of a Gendarme](https://night-workers-press.github.io/book/memoirs-of-a-gendarme.html): Pierre-Alexis Ponson du Terrail, Mémoires d'un gendarme
+- [Nights in the Breda Quarter](https://night-workers-press.github.io/book/nights-in-the-breda-quarter.html): Pierre-Alexis Ponson du Terrail, Les Nuits du quartier Bréda
+- [Nights at the Maison Dorée](https://night-workers-press.github.io/book/nights-at-the-maison-doree.html): Pierre-Alexis Ponson du Terrail, Les Nuits de la Maison-Dorée
+- [The Fairy of Auteuil](https://night-workers-press.github.io/book/the-fairy-of-auteuil.html): Pierre-Alexis Ponson du Terrail, La Fée d'Auteuil
+- [Jeanne](https://night-workers-press.github.io/book/jeanne.html): Pierre-Alexis Ponson du Terrail
+- [The Chambrion](https://night-workers-press.github.io/book/the-chambrion.html): Pierre-Alexis Ponson du Terrail, Le Chambrion
+- [The Cricket of the Mill](https://night-workers-press.github.io/book/the-cricket-of-the-mill.html): Pierre-Alexis Ponson du Terrail, Le Grillon du moulin
+- [The Dead Baroness](https://night-workers-press.github.io/book/the-dead-baroness.html): Pierre-Alexis Ponson du Terrail, La Baronne trépassée
+- [The Oath of the Red Men](https://night-workers-press.github.io/book/the-oath-of-the-red-men.html): Pierre-Alexis Ponson du Terrail, Le Serment des Hommes Rouges
+- [Blow-Forever the Huntsman](https://night-workers-press.github.io/book/blow-forever-the-huntsman.html): Pierre-Alexis Ponson du Terrail, Le Piqueur Sonne-Toujours
+- [The Devil's Castle](https://night-workers-press.github.io/book/the-devil-s-castle.html): Pierre-Alexis Ponson du Terrail, Le Castel du Diable
+
+### The Gaboriau Project
+
+- [The Lerouge Case](https://night-workers-press.github.io/book/the-lerouge-case.html): Émile Gaboriau, L'Affaire Lerouge (1866)
+- [The Crime at Orcival](https://night-workers-press.github.io/book/the-crime-at-orcival.html): Émile Gaboriau, Le Crime d'Orcival (1867)
+- [File No. 113](https://night-workers-press.github.io/book/file-no-113.html): Émile Gaboriau, Le Dossier n° 113 (1867)
+- [The Blackmailers](https://night-workers-press.github.io/book/the-blackmailers.html): Émile Gaboriau, Les Esclaves de Paris (1868)
+- [The Champdoce Secret](https://night-workers-press.github.io/book/the-champdoce-secret.html): Émile Gaboriau, Le Secret des Champdoce (1868)
+- [Monsieur Lecoq, Book One](https://night-workers-press.github.io/book/monsieur-lecoq-book-one.html): Émile Gaboriau, Monsieur Lecoq, première partie : L'Enquête (1869)
+- [Monsieur Lecoq, Book Two](https://night-workers-press.github.io/book/monsieur-lecoq-book-two.html): Émile Gaboriau, Monsieur Lecoq, deuxième partie : L'Honneur du nom (1869)
+- [Monsieur Lecoq, Book Three](https://night-workers-press.github.io/book/monsieur-lecoq-book-three.html): Émile Gaboriau, Monsieur Lecoq, deuxième partie (fin) : L'Honneur du nom (1869)
+- [The Gilded Clique](https://night-workers-press.github.io/book/the-gilded-clique.html): Émile Gaboriau, La Clique dorée (1871)
+- [A Noose Around His Neck, Book One](https://night-workers-press.github.io/book/a-noose-around-his-neck-book-one.html): Émile Gaboriau, La Corde au cou (1873)
+- [A Noose Around His Neck, Book Two](https://night-workers-press.github.io/book/a-noose-around-his-neck-book-two.html): Émile Gaboriau, La Corde au cou (1873)
+- [The Infernal Life, Book One](https://night-workers-press.github.io/book/the-infernal-life-book-one.html): Émile Gaboriau, La Vie infernale (1870). Forthcoming
+- [The Infernal Life, Book Two](https://night-workers-press.github.io/book/the-infernal-life-book-two.html): Émile Gaboriau, La Vie infernale (1870). Forthcoming
+- [The Downfall, Book One](https://night-workers-press.github.io/book/the-downfall-book-one.html): Émile Gaboriau, La Dégringolade (1872). Forthcoming
+- [The Downfall, Book Two](https://night-workers-press.github.io/book/the-downfall-book-two.html): Émile Gaboriau, La Dégringolade (1872). Forthcoming
+- [The Downfall, Book Three](https://night-workers-press.github.io/book/the-downfall-book-three.html): Émile Gaboriau, La Dégringolade (1872). Forthcoming
+- [Other People's Money, Book One](https://night-workers-press.github.io/book/other-people-s-money-book-one.html): Émile Gaboriau, L'Argent des autres (1874). Forthcoming
+- [Other People's Money, Book Two](https://night-workers-press.github.io/book/other-people-s-money-book-two.html): Émile Gaboriau, L'Argent des autres (1874). Forthcoming
+- [The Little Old Man of Batignolles](https://night-workers-press.github.io/book/the-little-old-man-of-batignolles.html): Émile Gaboriau, Le Petit Vieux des Batignolles (1876). Forthcoming
+- [The Paper Men](https://night-workers-press.github.io/book/the-paper-men.html): Émile Gaboriau, Les Gens de bureau (1862)
+- [The 13th Hussars](https://night-workers-press.github.io/book/the-13th-hussars.html): Émile Gaboriau, Le 13e Hussards (1861). Forthcoming
+- [Marriages of Chance](https://night-workers-press.github.io/book/marriages-of-chance.html): Émile Gaboriau, Mariages d'aventure (1862). Forthcoming
+- [Famous Petticoats, First Series](https://night-workers-press.github.io/book/famous-petticoats-first-series.html): Émile Gaboriau, Les Cotillons célèbres, première série (1861). Forthcoming
+- [Famous Petticoats, Second Series](https://night-workers-press.github.io/book/famous-petticoats-second-series.html): Émile Gaboriau, Les Cotillons célèbres, deuxième série (1861). Forthcoming
+- [Captain Coutanceau](https://night-workers-press.github.io/book/captain-coutanceau.html): Émile Gaboriau, Le Capitaine Coutanceau (1878). Forthcoming
+- [The Loves of a Poisoner](https://night-workers-press.github.io/book/the-loves-of-a-poisoner.html): Émile Gaboriau, Les Amours d'une empoisonneuse (1881). Forthcoming
+
+### The Rostand Project
+
+- [Before the Panache](https://night-workers-press.github.io/book/before-the-panache.html): Edgard Bronce-Ceray, Avant le Panache
+- [Cyrano de Bergerac: The Panache Trilogy](https://night-workers-press.github.io/book/cyrano-de-bergerac-the-panache-trilogy.html): Edmond Rostand, Cyrano de Bergerac (1897)
+- [The Shadow and the Flame](https://night-workers-press.github.io/book/the-shadow-and-the-flame.html): Edgard Bronce-Ceray
+- [The Teacher's Song](https://night-workers-press.github.io/book/the-teacher-s-song.html): Edgard Bronce-Ceray
+- [Le Chant du Prof](https://night-workers-press.github.io/book/le-chant-du-prof.html): Edgard Bronce-Ceray (2026)
+
+### Rostand in English
+
+- [The Romancers](https://night-workers-press.github.io/book/the-romancers.html): Edmond Rostand, Les Romanesques (1894)
+- [The Distant Princess](https://night-workers-press.github.io/book/the-distant-princess.html): Edmond Rostand, La Princesse lointaine (1895)
+- [The Woman of Samaria](https://night-workers-press.github.io/book/the-woman-of-samaria.html): Edmond Rostand, La Samaritaine (1897)
+- [The Eaglet](https://night-workers-press.github.io/book/the-eaglet.html): Edmond Rostand, L'Aiglon (1900)
+- [Don Juan's Last Night](https://night-workers-press.github.io/book/don-juan-s-last-night.html): Edmond Rostand, La dernière nuit de Don Juan (1921)
+- [Musings](https://night-workers-press.github.io/book/musings.html): Edmond Rostand, Les Musardises (1890)
+- [The Canticle of the Wing](https://night-workers-press.github.io/book/the-canticle-of-the-wing.html): Edmond Rostand, Le Cantique de l'aile (1922)
+
+### The Great Works, Updated
+
+- [Les Misérables: American Dream](https://night-workers-press.github.io/book/les-miserables-american-dream.html): Edgard Bronce-Ceray
+- [Officially Dead](https://night-workers-press.github.io/book/officially-dead.html): Edgard Bronce-Ceray
+- [Candide au Donbass](https://night-workers-press.github.io/book/candide-au-donbass.html): Edgard Bronce-Ceray
+- [Ufficialmente Morto](https://night-workers-press.github.io/book/ufficialmente-morto.html): Edgard Bronce-Ceray
+
+### Bakumatsu Gaikokujin Kenbunroku
+
+- [日本での冒険](https://night-workers-press.github.io/book/an-adventure-in-japan.html): Eugène Collache, Une aventure au Japon (1874)
+- [An Adventure in Japan / Une aventure au Japon](https://night-workers-press.github.io/book/une-aventure-au-japon.html): Eugène Collache (1874)
+- [Hōgyoku](https://night-workers-press.github.io/book/hogyoku.html): Hijikata Toshizō, 豊玉発句集 (1863)
+- [Hōgyoku : les quarante et un haïkus](https://night-workers-press.github.io/book/hogyoku-japonais-francais.html): Hijikata Toshizō, 豊玉発句集 (1863)
+
+### Classics in Modern English
+
+- [Nobody's Boy](https://night-workers-press.github.io/book/nobody-s-boy.html): Hector Malot, Sans famille (1878)
+- [Michael Strogoff](https://night-workers-press.github.io/book/michael-strogoff.html): Jules Verne, Michel Strogoff (1876)
+- [The King of the Mountains](https://night-workers-press.github.io/book/the-king-of-the-mountains.html): Edmond About, Le Roi des montagnes (1857)
+- [Romain Kalbris](https://night-workers-press.github.io/book/romain-kalbris.html): Hector Malot (1869)
+- [Jack](https://night-workers-press.github.io/book/jack.html): Alphonse Daudet (1876)
+- [The General](https://night-workers-press.github.io/book/the-general.html): Alexandre Dumas, Mes Mémoires (chapitres I à XX) (1852)
+- [The Ironmaster](https://night-workers-press.github.io/book/the-ironmaster.html): Georges Ohnet, Le Maître de forges (1882)
+- [The Mystery of the Yellow Room](https://night-workers-press.github.io/book/the-mystery-of-the-yellow-room.html): Gaston Leroux, Le Mystère de la chambre jaune (1908)
+- [Nobody's Girl](https://night-workers-press.github.io/book/nobody-s-girl.html): Hector Malot, En famille (1893). Forthcoming
+- [The Romance of a Poor Young Man](https://night-workers-press.github.io/book/the-romance-of-a-poor-young-man.html): Octave Feuillet, Le Roman d'un jeune homme pauvre (1858). Forthcoming
+- [The Two Little Vagrants, Part I](https://night-workers-press.github.io/book/the-two-little-vagrants-part-i.html): Pierre Decourcelle, Les Deux Gosses. Forthcoming
+- [The Two Little Vagrants, Part II](https://night-workers-press.github.io/book/the-two-little-vagrants-part-ii.html): Pierre Decourcelle, Les Deux Gosses. Forthcoming
+- [The Two Little Vagrants, Part III](https://night-workers-press.github.io/book/the-two-little-vagrants-part-iii.html): Pierre Decourcelle, Les Deux Gosses. Forthcoming
+- [The Doll, Volume One](https://night-workers-press.github.io/book/the-doll-volume-one.html): Bolesław Prus, Lalka (1890). Forthcoming
+- [The Doll, Volume Two](https://night-workers-press.github.io/book/the-doll-volume-two.html): Bolesław Prus, Lalka (1890). Forthcoming
+- [The Doll, Volume Three](https://night-workers-press.github.io/book/the-doll-volume-three.html): Bolesław Prus, Lalka (1890). Forthcoming
+- [A State Secret](https://night-workers-press.github.io/book/a-state-secret.html): Paul Féval fils, Secret d'État (1928). Forthcoming
+- [The Escape of the Iron Mask](https://night-workers-press.github.io/book/the-escape-of-the-iron-mask.html): Paul Féval fils, L'Évasion du Masque de Fer (1928). Forthcoming
+- [Cyrano's Wedding](https://night-workers-press.github.io/book/cyrano-s-wedding.html): Paul Féval fils, Les Noces de Cyrano (1928). Forthcoming
+- [Surcouf, King of the Corsairs](https://night-workers-press.github.io/book/surcouf-king-of-the-corsairs.html): Arthur Bernède, Surcouf, roi des corsaires (1925). Forthcoming
+
+### Classics Retold
+
+- [The Pardaillans, Volume 1: Adapted and Illustrated](https://night-workers-press.github.io/book/the-pardaillans-volume-1-retold.html): Michel Zévaco, Les Pardaillan (1907). Forthcoming
+- [The Epic of Love: The Pardaillans, Volume 2, Adapted and Illustrated](https://night-workers-press.github.io/book/the-epic-of-love-retold.html): Michel Zévaco, L'Épopée d'amour (1907). Forthcoming
+- [Nobody's Boy, Retold for Young Readers](https://night-workers-press.github.io/book/nobody-s-boy-retold.html): Hector Malot, Sans famille (1878)
+- [Nobody's Girl, Retold for Young Readers](https://night-workers-press.github.io/book/nobody-s-girl-retold.html): Hector Malot, En famille (1893)
+- [Sailing with Surcouf](https://night-workers-press.github.io/book/sailing-with-surcouf.html): Louis Garneray, Voyages, aventures et combats (extraits) (1851)
+- [Les Pardaillan, tome 1](https://night-workers-press.github.io/book/les-pardaillan-tome-1.html): Michel Zévaco, Les Pardaillan (1907)
+- [Les Pardaillan, tome 2 : L'Épopée d'amour](https://night-workers-press.github.io/book/les-pardaillan-tome-2.html): Michel Zévaco, L'Épopée d'amour (1907)
+- [En mer avec Surcouf](https://night-workers-press.github.io/book/en-mer-avec-surcouf.html): Louis Garneray, Voyages, aventures et combats (extraits) (1851)
+
+### Origins
+
+- [The Nightworkers](https://night-workers-press.github.io/book/the-nightworkers.html): Alexandre Marius Jacob, Les Travailleurs de la Nuit
