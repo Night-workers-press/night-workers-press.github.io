@@ -125,3 +125,7 @@ et ne sont pas comptés dans les compteurs. Pour publier l'un d'eux :
   structurées (livre, fil d'Ariane, questions), l'ordre de lecture de sa série et des liens
   vers les titres voisins. Les listes du catalogue et des rayons sont aussi écrites en dur
   dans le HTML : après un ajout dans `catalogue.js`, il faut régénérer les pages.
+
+### Paris, la nuit
+
+`paris-by-night.html` : carte interactive. Moteur `assets/map.js`, styles `assets/map.css`, fond et tuiles `assets/map/`. Les lieux, extraits compris, sont dans le bloc JSON `pm-data` de la page. Trois pages dérivées : `arsene-lupins-paris.html`, `zevaco-paris.html`, `rocambole-lecoq-paris.html`.

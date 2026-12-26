@@ -21,6 +21,13 @@ Wikidata: Q141989454 · Distribution: Amazon (Kindle, paperback, hardcover)
 - [Bakumatsu Gaikokujin Kenbunroku](https://night-workers-press.github.io/programmes.html): parallel-text English–Japanese editions with full furigana.
 - [Classics Retold / Les classiques redécouverts](https://night-workers-press.github.io/programmes.html#retold): illustrated retellings of French adventure classics for readers from eight up, in English and in French.
 
+## Paris by night
+
+- [Paris by night](https://night-workers-press.github.io/paris-by-night.html): interactive map, a plan of Paris from Jacoubet atlas (1836) with 29 scenes from the novels at their addresses.
+- [Arsène Lupin's Paris](https://night-workers-press.github.io/arsene-lupins-paris.html): Where Maurice Leblanc set Arsène Lupin in Paris: the rue Clapeyron, the Santé prison, Passy, the Opéra. Seven addresses, seven scenes, and what stands there now.
+- [The Paris of Pardaillan](https://night-workers-press.github.io/zevaco-paris.html): The Tour de Nesle, the Court of Miracles, the bell of Saint Bartholomew's night: nine places in Michel Zévaco's Paris, from 1314 to Louis XV, and what is left.
+- [The Paris of Lecoq and Rocambole](https://night-workers-press.github.io/rocambole-lecoq-paris.html): Before Baker Street there was the rue Montmartre. Eleven places from Gaboriau and Ponson du Terrail, where the detective novel and the master criminal were born.
+
 ## Reading guides
 
 - [Arsène Lupin books in order](https://night-workers-press.github.io/arsene-lupin-reading-order.html): Every Arsène Lupin book by Maurice Leblanc in order, with the French titles, dates, where to start, and new unabridged English translations of each one.
