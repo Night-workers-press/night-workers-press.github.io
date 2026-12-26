@@ -15,6 +15,8 @@
   function detect() {
     var s = get();
     if (s === 'fr' || s === 'en' || s === 'ja') return s;
+    var home = document.documentElement.getAttribute('data-home');
+    if (home === 'fr' || home === 'en') return home;   // a page written first in one language opens in it
     var n = (navigator.language || 'en').toLowerCase();
     if (n.indexOf('fr') === 0) return 'fr';
     if (n.indexOf('ja') === 0) return 'ja';
@@ -119,7 +121,7 @@
     var c = candidates(b);
     if (c.length) {
       inner += '<img src="' + esc(c[0]) + '" data-nx="' + esc(c.slice(1).join('|')) + '"' +
-               ' alt="' + esc(b.t) + '" loading="lazy"' +
+               ' alt="' + esc(b.t + ', ' + b.au) + ': book cover" loading="lazy"' +
                ' onerror="' + NEXT + '" onload="' + CHECK + '"' +
                ' style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;' +
                'opacity:0;transition:opacity .35s">';
@@ -145,7 +147,9 @@
       var ser = el.getAttribute('data-ser');
       var au = el.getAttribute('data-au');
       var tr = el.getAttribute('data-tr');
+      var fresh = el.getAttribute('data-new');
       var list = books().filter(function (b) {
+        if (fresh && !b.new) return false;
         if (prog && b.prog !== prog) return false;
         if (ser && b.ser !== ser) return false;
         if (au && b.au !== au) return false;
@@ -155,11 +159,8 @@
       var html = '';
       for (var j = 0; j < list.length; j++) {
         var b = list[j];
-        var label = b.ser === 'Les Pardaillan' && b.pos
-          ? 'Vol. ' + b.pos
-          : (b.pos ? 'No. ' + b.pos : b.t);
         var u = bookUrl(b);
-        var cap = esc(b.pos ? label : b.t);
+        var cap = esc(b.t);
         if (u) cap = '<a href="' + u + '" style="text-decoration:none">' + cap + '</a>';
         html += '<div class="sv">' + cover(b, b.t) +
           '<div class="svn">' + cap + '</div>' +
@@ -181,17 +182,18 @@
         if (prog && b.prog !== prog) return false;
         if (au && b.au !== au) return false;
         if (tr && b.tr !== tr) return false;
-        return true;
+        return !!b.pub;            // forthcoming titles are listed, not counted
       }).length;
       el.textContent = n;
     }
   }
 
   /* ---------- catalogue ---------- */
-  var state = { prog: 'all', tr: 'all', fmt: 'all', q: '', sort: 'ser', dir: 1 };
+  var state = { prog: 'all', tr: 'all', fmt: 'all', q: '', sort: 'order', dir: 1 };
 
   var PROG_LABEL = {
     zevaco: ['The Zévaco Project', 'Le Projet Zévaco'],
+    retold: ['Classics Retold', 'Les classiques redécouverts'],
     gaboriau: ['The Gaboriau Project', 'Le Projet Gaboriau'],
     rocambole: ['The Rocambole Saga', 'La Saga Rocambole'],
     lostfrench: ['Lost French Thrillers', 'Romans oubliés'],
@@ -242,7 +244,7 @@
     if (state.fmt === 'pub' && !b.pub) return false;
     if (state.fmt === 'soon' && b.pub) return false;
     if (state.q) {
-      var hay = (b.t + ' ' + (b.sub || '') + ' ' + (b.fr || '') + ' ' + b.au + ' ' + (b.tr || '') + ' ' + (b.ser || '')).toLowerCase();
+      var hay = (b.t + ' ' + (b.sub || '') + ' ' + (b.fr || '') + ' ' + (b.fr_title || '') + ' ' + b.au + ' ' + (b.tr || '') + ' ' + (b.ser || '')).toLowerCase();
       if (hay.indexOf(state.q) === -1) return false;
     }
     return true;
@@ -252,7 +254,7 @@
     var fr = window.NW_lang() === 'fr';
     var list = books().filter(match);
     var key = state.sort, dir = state.dir;
-    list.sort(function (a, b) {
+    if (key !== 'order') list.sort(function (a, b) {
       var x, y;
       if (key === 'ser') {
         x = (a.prog || '') + '|' + (a.ser || '') + '|' + String(1000 + (a.pos || 0));
