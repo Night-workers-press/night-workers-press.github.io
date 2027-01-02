@@ -73,6 +73,7 @@
 
   /* ---------- helpers ---------- */
   var AMZ = 'https://www.amazon.com/dp/';
+  var GPL = 'https://play.google.com/store/books/details?id=';
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
@@ -90,6 +91,7 @@
     if (b.k) h += '<a class="mk k" href="' + AMZ + b.k + '" target="_blank" rel="noopener">Kindle</a>';
     if (b.p) h += '<a class="mk p" href="' + AMZ + b.p + '" target="_blank" rel="noopener">Paper</a>';
     if (b.h) h += '<a class="mk h" href="' + AMZ + b.h + '" target="_blank" rel="noopener">Hardcover</a>';
+    if (b.g) h += '<a class="mk g" href="' + GPL + b.g + '" target="_blank" rel="noopener">Google Play</a>';
     if (!h) h += '<span class="mk p" style="opacity:.55">Soon</span>';
     return h;
   }
@@ -149,7 +151,7 @@
       var tr = el.getAttribute('data-tr');
       var fresh = el.getAttribute('data-new');
       var list = books().filter(function (b) {
-        if (fresh && !b.new) return false;
+        if (fresh && (!b.new || b.cont)) return false;
         if (prog && b.prog !== prog) return false;
         if (ser && b.ser !== ser) return false;
         if (au && b.au !== au) return false;
@@ -240,6 +242,7 @@
     if (state.fmt === 'k' && !b.k) return false;
     if (state.fmt === 'p' && !b.p) return false;
     if (state.fmt === 'h' && !b.h) return false;
+    if (state.fmt === 'g' && !b.g) return false;
     if (state.fmt === 'new' && !b.new) return false;
     if (state.fmt === 'pub' && !b.pub) return false;
     if (state.fmt === 'soon' && b.pub) return false;
