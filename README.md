@@ -12,10 +12,10 @@ Aucune dépendance, aucun build : il suffit d'ouvrir `index.html`.
 | `programmes.html` | Les 11 programmes éditoriaux, avec les rayons de couvertures |
 | `catalogue.html` | Catalogue complet, filtrable et triable |
 | `edgard-bronce-ceray.html` · `sofia-hamett.html` · `charles-hidetamabiveti.html` | Profils + bibliographies |
-| `guides.html` et 11 guides | Ordres de lecture par auteur (Lupin, Rocambole, Pardaillan, Lecoq, Rostand, Malot, Surcouf, jeunesse) |
+| `guides.html` et 12 guides | Ordres de lecture par auteur (Lupin, Rocambole, Pardaillan, Lecoq, Rostand, Malot, Surcouf, jeunesse) |
 | `about.html` | Origine du nom, la règle en trois mots, droits et contact |
 | `acknowledgements.html` | **Nos dettes** — Sue Lloyd & The Genge Press, Black Coat Press, les archives |
-| `book/*.html` | **179 pages livre** — synopsis, métadonnées, extrait de ~1 200 mots, contexte, navigation dans la série |
+| `book/*.html` | **187 pages livre** — synopsis, métadonnées, extrait de ~1 200 mots, contexte, navigation dans la série |
 
 ## Le seul fichier à modifier : `assets/catalogue.js`
 
@@ -48,6 +48,7 @@ Ajouter un livre = ajouter une ligne.
 | `ser` | série, pour les rayons (`Les Pardaillan`, `Le Capitan`, `Novels & Diptychs`…) |
 | `pos` | numéro dans la série |
 | `k` / `p` / `h` | ASIN Kindle / broché / relié — les boutons se créent tout seuls |
+| `g` | identifiant Google Play Livres de l'ebook (adresse `play.google.com/store/books/details?id=…`) |
 | `cov` | URL de la couverture ; si absente ou cassée, une couverture typographique s'affiche |
 | `new` | `1` pour afficher le badge « new » et apparaître dans le filtre « Récents » |
 
@@ -97,7 +98,7 @@ autre page, il suffit d'ajouter des `<span data-l="ja">` et le bouton correspond
 
 ## Pages livre et SEO
 
-Les 179 pages sous `book/` sont l'essentiel du référencement : chacune porte un
+Les 187 pages sous `book/` sont l'essentiel du référencement : chacune porte un
 synopsis original en anglais et en français, un extrait d'environ 1 200 mots pris
 au début du livre (quand le texte anglais publié est disponible), une note de contexte
 sur l'auteur, et des liens vers le reste de la série. Aucun de ces textes n'est repris d'Amazon — pas de contenu dupliqué.
@@ -108,7 +109,7 @@ page se met à jour pour tout sauf l'extrait, qui est figé dans le HTML.
 
 ### Titres à paraître
 
-35 des 179 titres n'ont pas encore d'ASIN. Ils affichent un badge « à paraître »
+10 des 187 titres ne sont pas encore en vente. Ils affichent un badge « à paraître »
 et ne sont pas comptés dans les compteurs. Pour publier l'un d'eux :
 
 1. ajouter `"k":"B0…"` et `"p":"B0…"` à sa ligne dans `assets/catalogue.js` ;
